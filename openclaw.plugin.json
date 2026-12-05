@@ -1,0 +1,15 @@
+{
+  "id": "roborun",
+  "name": "Roborun robot",
+  "description": "Control a Roborun robot: prompt a move, change posture, stop, read its status and camera",
+  "categories": ["other"],
+  "contracts": { "tools": ["robot_move", "robot_posture", "robot_stop", "robot_status", "robot_camera"] },
+  "activation": { "onStartup": true },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "apiUrl": { "type": "string", "description": "The robot's local Roborun API (default http://127.0.0.1:8120, or ROBORUN_API)" }
+    }
+  }
+}

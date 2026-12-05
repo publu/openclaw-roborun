@@ -1,0 +1,10 @@
+{
+  "name": "openclaw-roborun",
+  "version": "0.1.0",
+  "description": "OpenClaw plugin: drive a Roborun robot (walk, turn, postures, stop, camera) through its local Roborun API",
+  "license": "Apache-2.0",
+  "type": "module",
+  "dependencies": { "typebox": "1.4.3" },
+  "peerDependencies": { "openclaw": ">=2026.3.24-beta.2" },
+  "openclaw": { "extensions": ["./index.ts"] }
+}
